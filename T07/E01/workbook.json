@@ -1,0 +1,48 @@
+{
+  "sample": true,
+  "topic_code": "T07",
+  "topic_name": "The Occupant–Relationship Distinction",
+  "episode": 1,
+  "title": "Changing who holds power does not remove the hierarchy",
+  "episode_url": "/Articles/",
+  "minutes": "15–25",
+  "topic_mark": "",
+  "submit_url": "",
+  "moment": {
+    "text": "A new manager arrives, and everyone hopes things will change. Six months later, the meetings feel exactly the same.",
+    "prompt": "Where have you seen your own version of this?",
+    "help": "A workplace, a family, a club, a school, a group of friends: somewhere a new person arrived and you expected things to change.",
+    "placeholder": "Describe it in a few sentences: who arrived, what you hoped, what happened."
+  },
+  "pattern": {
+    "name": "The Occupant–Relationship Distinction",
+    "known_as": "the difference between agents and structures",
+    "body": "Every position sits inside an arrangement: the rules, habits, incentives and expectations around it. When a situation goes wrong, it is natural to blame the person in the position and to hope a new person will fix it. Sometimes they do. But often the arrangement keeps producing the same result, whoever holds the position. Seeing the difference tells you where change can actually happen.",
+    "a": "The occupant",
+    "a_desc": "who holds the position: their choices, skills and character",
+    "b": "The relationship",
+    "b_desc": "the arrangement around it: rules, habits, incentives, expectations"
+  },
+  "observe_intro": "Answer from what actually happened, not what should have. Any answer, including “I’m not sure”, is a valid observation.",
+  "observe": [
+    { "q": "When did you last hope that a new person would fix a situation?", "help": "Think of the most recent time, however small." },
+    { "q": "After the change of person, what stayed the same?", "help": "Meetings, decisions, who gets heard, how long things take." },
+    { "q": "What mainly changed?", "type": "choice", "options": ["Not much", "Mostly who benefits", "How things are done", "I’m not sure"] },
+    { "q": "What rule, habit or expectation was still in place after the new person arrived?", "placeholder": "For example: decisions still go through one person; deadlines are still set from above." }
+  ],
+  "examine": {
+    "title": "Separate the person from the arrangement",
+    "instructions": "In your situation, write down what belongs to the person in the position, and what belongs to the arrangement around them. One line per box. Leave a box empty if nothing fits.",
+    "a_label": "Belongs to the person",
+    "a_desc": "Their choices, skills, temperament",
+    "b_label": "Belongs to the arrangement",
+    "b_desc": "Rules, habits, incentives, expectations that any person in that role would face",
+    "rows": 3,
+    "after_q": "Looking at both columns, which one explains more of what you saw?"
+  },
+  "watch": {
+    "text": "Notice one moment this week when someone is blamed or praised for something the arrangement would have produced anyway.",
+    "prompt": "Where are you most likely to see it?"
+  },
+  "mirror": "Where are you waiting for a new person to fix something that the arrangement itself keeps producing?"
+}
