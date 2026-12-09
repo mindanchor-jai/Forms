@@ -1,6 +1,6 @@
 """Builds one Weekly Workbook page from its content file.
 
-  python3 _build/build_workbook.py T07/E01/workbook.json        -> T07/E01/index.html
+  python3 _build/build_workbook.py T07/E01/workbook.json        -> T07/E01/workbook/index.html
   python3 _build/build_workbook.py T07/E01/workbook.json --preview DIR   (self-contained copy for a preview)
 
 The content file is DL-01's approved output (Prompt Library). The page design lives only here and in
@@ -153,6 +153,7 @@ if __name__ == "__main__":
         open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(build(c, "", ""))
         print("preview ->", out)
     else:
-        dst = os.path.join(os.path.dirname(src), "index.html")
+        os.makedirs(os.path.join(os.path.dirname(src), "workbook"), exist_ok=True)
+        dst = os.path.join(os.path.dirname(src), "workbook", "index.html")
         open(dst, "w", encoding="utf-8").write(build(c))
         print("built ->", dst)
