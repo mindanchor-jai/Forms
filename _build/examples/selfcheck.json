@@ -1,0 +1,32 @@
+{
+  "sample": true,
+  "topic_code": "T07",
+  "topic_name": "The Occupant–Relationship Distinction",
+  "episode": 1,
+  "title": "Changing who holds power does not remove the hierarchy",
+  "question": "How strongly does this pattern run in your decisions?",
+  "topic_mark": "",
+  "submit_url": "",
+  "scale": ["Rarely", "Sometimes", "Often", "Almost always"],
+  "statements": [
+    { "text": "When something goes wrong at work or at home, my first thought is about who is responsible." },
+    { "text": "I expect a new leader, partner or manager to change how things feel." },
+    { "text": "When I picture fixing a problem, I picture replacing someone." },
+    { "text": "I notice the same problems coming back after the people involved have changed." },
+    { "text": "I look at the rules and habits around a situation before I judge the people in it.", "reverse": true }
+  ],
+  "bands": [
+    { "name": "Runs lightly", "max": 4,
+      "reading": "Your answers suggest you already look past the person to the arrangement around them most of the time.",
+      "observe": "Notice the one place this week where you still expected a new person to change things.",
+      "next": { "label": "Read this week's Episode", "url": "/Articles/" } },
+    { "name": "Runs at times", "max": 9,
+      "reading": "Your answers suggest the pattern shapes some of your decisions: in some situations you look at the arrangement, in others at the person.",
+      "observe": "Watch for the moment you start hoping a person will fix what the arrangement keeps producing.",
+      "next": { "label": "Work it through in the Workbook", "url": "/Forms/T07/E01/workbook/" } },
+    { "name": "Runs strongly", "max": 15,
+      "reading": "Your answers suggest that when something goes wrong, your attention goes first to the person in the position.",
+      "observe": "Before your next judgment about a person this week, write down the rules and habits around them first.",
+      "next": { "label": "Work it through in the Workbook", "url": "/Forms/T07/E01/workbook/" } }
+  ]
+}
