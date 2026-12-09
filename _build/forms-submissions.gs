@@ -1,6 +1,6 @@
 /**
  * Mind Anchor: Workbook submissions and Self-check totals (Google Apps Script).
- * Receives optional Workbook submissions and optional anonymous Self-check answers from mindanchors.com/Forms/,
+ * Receives optional Workbook submissions and optional anonymous Self-check answers (the Self-check lives on the mindanchors.com homepage),
  * one row each, in two tabs: "Workbook submissions" and "Self-check totals". One web-app URL serves both. Kept separate from the Strategic Inquiry sheet: Workbooks are
  * never routed into commercial review (Constitution Part II, Article 14.3; Part IV, Article 30.4).
  *
@@ -9,7 +9,7 @@
  *  2. In that sheet: Extensions > Apps Script. Replace the code with this file. Save.
  *  3. Deploy > New deployment > type "Web app". Execute as: Me. Who has access: Anyone. Deploy.
  *  4. Copy the web app URL (it ends in /exec) and give it to Claude: it goes into each Workbook's
- *     and Self-check content file as "submit_url". Until then, Workbooks offer Save as PDF and Copy only,
+ *     content file and each Self-check content file (/assets/T[xx]/E[yy]/selfcheck.json in the homepage repository) as "submit_url". Until then, Workbooks offer Save as PDF and Copy only,
  *     and Self-checks do not offer the anonymous totals.
  * Workbook rows are deleted after 12 months (Part IV, Article 37.6). Self-check rows hold no personal data.
  */
