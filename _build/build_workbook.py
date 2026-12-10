@@ -119,7 +119,7 @@ def build(c, prefix_site=SITE, prefix_forms=FORMS):
   <div class="summary"><h3>{E(c["title"])}</h3><dl id="wb-summary"></dl></div>
   <div class="acts"><button class="btn solid" id="wb-pdf" type="button">Save as PDF</button><button class="btn" id="wb-copy" type="button">Copy my reflection</button><span class="saved" id="wb-saved" aria-live="polite"></span></div>
 
-  <form class="sub" id="wb-submit" novalidate>
+  <form class="sub" id="wb-submit" novalidate><div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
     <h3>Send it to Mind Anchor (optional)</h3>
     <p>You do not need to send anything. If you do, the founder reads it. It is never treated as a request for paid help.</p>
     <label class="consent"><input type="checkbox" name="reply"> <span>I would like a reply by email.</span></label>

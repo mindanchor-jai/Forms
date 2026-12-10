@@ -5,7 +5,11 @@
 (function(){
   var root=document.querySelector('[data-workbook]');
   if(!root)return;
-  var ID=root.dataset.workbook, URL_=root.dataset.submit||'', KEY='ma-wb-'+ID;
+  var ID=root.dataset.workbook, KEY='ma-wb-'+ID;
+  /* Submissions go to the Google Form "MA · Workbook submissions" (responses in its Sheet; Google emails Jai).
+     Never edit that form: the entry numbers below are fixed. */
+  var URL_='https://docs.google.com/forms/d/e/1FAIpQLSc4nk5wp9ZrLAfhjXFEyNPdYtcxjgBUhhrmIh7LVcQp3tFeiQ/formResponse';
+  var GF={workbook:1058232191,reply:1152493456,name:1020922651,email:1740864834,consent_read:908989576,consent_anonymised:2039097688,answers:1754862707,sent_at:899454382};
   var fields=[].slice.call(root.querySelectorAll('[data-q]'));
   var store={get:function(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return {}}},
              set:function(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}},
@@ -69,16 +73,15 @@
     var reply=form.querySelector('[name=reply]'),who=form.querySelector('.who'),st=form.querySelector('.status');
     function sync(){who.hidden=!reply.checked;who.querySelectorAll('input').forEach(function(i){i.required=reply.checked})}
     reply.addEventListener('change',sync);sync();
-    if(!URL_){form.querySelector('[type=submit]').disabled=true;st.textContent='Sending is not switched on yet. You can still save or copy your reflection.';}
     form.addEventListener('submit',function(e){
       e.preventDefault();
       if(!form.querySelector('[name=consent_read]').checked){st.className='status err';st.textContent='Please tick the first box so Mind Anchor may read what you send.';return}
-      var data=new URLSearchParams();
-      data.append('workbook',ID);data.append('answers',JSON.stringify(collect()));
-      data.append('reply',reply.checked?'yes':'no');
-      data.append('name',reply.checked?form.name.value:'');data.append('email',reply.checked?form.email.value:'');
-      data.append('consent_read','yes');data.append('consent_anonymised',form.querySelector('[name=consent_anon]').checked?'yes':'no');
-      data.append('sent_at',new Date().toISOString());
+      if(form.querySelector('[name=website]')&&form.querySelector('[name=website]').value){st.className='status ok';st.textContent='Sent. Thank you.';return}
+      var text=fields.map(function(el){return (el.dataset.label||el.dataset.q)+'\n'+(value(el)||'(left blank)')}).join('\n\n');
+      var v={workbook:ID,reply:reply.checked?'Yes':'No',name:reply.checked?form.name.value:'',email:reply.checked?form.email.value:'',
+        consent_read:'Yes',consent_anonymised:form.querySelector('[name=consent_anon]').checked?'Yes':'No',answers:text,
+        sent_at:new Date().toLocaleString('en-GB',{timeZone:'Asia/Kolkata',dateStyle:'medium',timeStyle:'short'})+' IST'};
+      var data=new URLSearchParams();Object.keys(GF).forEach(function(k){data.append('entry.'+GF[k],v[k])});
       st.className='status';st.textContent='Sending…';
       fetch(URL_,{method:'POST',mode:'no-cors',body:data}).then(function(){
         st.className='status ok';st.textContent='Sent. Thank you. '+(reply.checked?'Mind Anchor will reply by email.':'No reply will be sent, as you chose.');

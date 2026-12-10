@@ -1,1 +1,1 @@
-The code for every website form (Workbook submissions and Self-check totals included) is in the Enquiry repository: _build/mind-anchor-forms.gs. Paste the same file into the "Forms submissions" sheet's Apps Script project.
+Workbook submissions go to the Google Form "MA · Workbook submissions"; see Enquiry/_build/FORMS.md.
