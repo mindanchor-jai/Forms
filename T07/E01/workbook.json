@@ -1,0 +1,77 @@
+{
+ "topic_code": "T07",
+ "topic_name": "The Repetition–Commitment Distinction",
+ "episode": 1,
+ "title": "One Missed Day",
+ "episode_url": "/Articles/Repetition-Commitment%20Distinction/07(01).html",
+ "minutes": "15–25",
+ "topic_mark": "/Articles/Repetition-Commitment%20Distinction/Tortoise.png",
+ "moment": {
+  "text": "You are forty days into something small. A walk before breakfast, a page of writing, ten minutes of stretching before work. Nobody asked you to do it. You chose it, and for forty mornings you kept choosing it. On day forty-one, something gets in the way, and the day passes without it. On day forty-two you wake up, and you don't start again. Nothing about the routine has changed overnight. The shoes are by the door; the notebook is where you left it. Only the count is broken. And with it, somehow, the whole effort feels finished.",
+  "prompt": "Think of a small routine of your own that stopped after a break. What was it, and what happened?",
+  "help": "Choose something simple that you picked for yourself, like a walk, a page a day, or a short practice. It can be from last week or from years ago.",
+  "placeholder": "For example: I wrote a page every morning for three weeks, then missed a Saturday, and…"
+ },
+ "pattern": {
+  "name": "A lapse, not an exit",
+  "known_as": "Habit formation",
+  "body": "When you repeat a simple behaviour in the same setting, it gradually becomes more automatic. Researchers call this habit formation. In one well-known study (Lally, van Jaarsveld, Potts and Wardle, European Journal of Social Psychology, 2010), 96 volunteers each repeated one daily eating, drinking or activity behaviour and rated how automatic it felt over 84 days. Missing one opportunity did not materially affect the process. It is one small study of simple routines, so it applies with limits: it says something about one missed day in a simple routine, not about complex work. Mind Anchor's distinction, which still needs testing, is this: the missed day is one event, and “it's over” is a conclusion drawn from it. Often it is the conclusion, not the day, that stops us from starting again.",
+  "a": "The missed day",
+  "a_desc": "The event itself: one day, out of many, when the routine didn't happen.",
+  "b": "What you decided it meant",
+  "b_desc": "The conclusion drawn from the event, such as “I've blown it” or “it was never real”."
+ },
+ "observe_intro": "Answer from what actually happened, not from what you think should have happened. Short answers are fine, and you can skip any question.",
+ "observe": [
+  {
+   "q": "When did a routine you chose for yourself last break after a run of days? What was it, and roughly how long had it run?",
+   "help": "A rough estimate is enough: days, weeks or months.",
+   "placeholder": "For example: a morning walk, about five weeks"
+  },
+  {
+   "q": "What got in the way on the day you missed it?",
+   "help": "Describe the day as it was. Leave out any judgement of it for now.",
+   "placeholder": "For example: an early meeting, then guests in the evening"
+  },
+  {
+   "q": "What did you say to yourself the next day about the routine? Try to remember the words as closely as you can.",
+   "help": "There is no right or wrong answer here. You are only noticing what you said.",
+   "placeholder": "For example: “Well, that's that, then.”"
+  },
+  {
+   "q": "Were you keeping count of it anywhere?",
+   "type": "choice",
+   "options": [
+    "Yes, written down or in an app",
+    "Only in my head",
+    "No, I wasn't counting",
+    "I’m not sure"
+   ]
+  },
+  {
+   "q": "After the break, what happened to the routine?",
+   "type": "choice",
+   "options": [
+    "I started again the next day",
+    "I started again after a while",
+    "I stopped and haven't gone back",
+    "I’m not sure"
+   ]
+  }
+ ],
+ "examine": {
+  "title": "The day and the meaning",
+  "instructions": "Take the break you described above. In the left column, write only what happened, the way a camera would have recorded it. In the right column, write what you concluded from it. Use one row for each thing. If a line doesn't fit neatly in one column, split it into two parts.",
+  "a_label": "What happened",
+  "a_desc": "Facts only: the day, what got in the way, and what you did instead.",
+  "b_label": "What I decided it meant",
+  "b_desc": "Conclusions only: what you told yourself about the routine, or about yourself.",
+  "rows": 3,
+  "after_q": "Looking at the two columns, which one did more to decide what happened next?"
+ },
+ "watch": {
+  "text": "This week, notice the next time you miss something small that you meant to do. Before you decide anything about it, catch the first sentence that comes to mind about what the miss means.",
+  "prompt": "Write that sentence here, word for word if you can, and note what you did the following day."
+ },
+ "mirror": "The last time a streak of yours broke, what ended it: the day you missed, or what you decided that day meant?"
+}
